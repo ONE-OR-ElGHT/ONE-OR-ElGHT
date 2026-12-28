@@ -17,7 +17,10 @@
 </div>
 <div align="center">
     ゛ㅤㅤㅤㅤㅤ𝐄𝐚𝐬𝐭 𝐂𝐨𝐚𝐬𝐭 𝐔𝐒𝐀 𝐄𝐒𝐓ㅤㅤㅤㅤㅤ゛
-    <div align="center">
+<div align="center">
+    ゛studying korean ,, romaja/hangul ◞
+    
+<div align="center">
     literally Souma's duplicate!
 </div>
 
