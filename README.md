@@ -1,6 +1,6 @@
 <[Y](https://github.com/82-major)3
 
-[Everypony](https://github.com/pt-everypony), thank you ♡
+[pt-everypony](https://github.com/pt-everypony), thank you ♡
 <img width="1070" height="190" alt="2126" src="https://github.com/user-attachments/assets/c94bab9a-5ec3-40dd-80f9-510a53b04505" />
 
 
