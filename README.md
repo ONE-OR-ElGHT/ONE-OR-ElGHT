@@ -36,7 +36,7 @@ _________
 
 ________
 
-check out my [strawpage](https://1derzzzz.straw.page) and my [atabook](https://leah365.atabook.org/) yo!!
+check out my [carrd](https://soumasoumaissocool.carrd.co/) , [strawpage](https://1derzzzz.straw.page) and my [atabook](https://leah365.atabook.org/) yo!!
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=C7C6FF&width=435&lines=%22+Put+your+tips+down+on+the+line;won't+stop+till+the+world+is+mine!+%22)](https://git.io/typing-svg)
 
